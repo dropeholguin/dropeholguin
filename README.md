@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/Ubicación-La%20Tebaida%2C%20Quindío%2C%20Colombia-2E7D32?style=flat" alt="Ubicación">
 </p>
 
+<p align="center">
+  <img src="./github-contribution-grid-snake.svg" alt="Contribuciones snake" width="100%">
+</p>
+
 ---
 
 ## 👋 Sobre mí
